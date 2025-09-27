@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "inter", sans-serif;
+}
+
+.section__4 {
+    background-image: url(Rectangle.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+.section__4 h2 {
+    padding-top: 60px;
+    color: white;
+    font-size: 40px;
+}
+
+.section__4 p {
+    padding-top: 30px;
+    font-size: 10px;
+    color: white;
+    font-size: 15px;
+}
+
+.section__4  {
+    text-align: center;
+}
+
+.section__4__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section__4__button button {
+    margin-top: 200px;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 50px;
+    padding: 20px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    transition: 0.5s;
+}
+
+.section__4__button button:hover {
+    background-color: black;
+    color: white;
+    transition: 0.5s;
+}
+
+footer {
+    padding: 70px;
+}
+
+.footer__in {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding-bottom: 70px;
+    border-bottom: 1px solid lightgray;
+}
+
+.footer__in__1 h3 {
+    color: black;
+}
+
+.footer__in__1 p {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: lightgray;
+}
+
+footer .cc {
+    color: lightgray;
+    text-align: center;
+    margin-top: 30px;
+}
